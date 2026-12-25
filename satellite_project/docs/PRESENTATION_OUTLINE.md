@@ -1,0 +1,11 @@
+# Presentation outline (about 15 minutes, 8 speakers about 2 minutes each)
+1. Problem and goals (Member 8)
+2. EuroSAT data and EDA (Member 1)
+3. Classification pipeline and augmentation (Member 2)
+4. Model A vs Model B and training results (Member 3)
+5. LoveDA data, masks and the image-mask consistency rules (Member 4)
+6. U-Net and training (Member 5)
+7. Evaluation: confusion matrix, IoU/Dice, error analysis, model comparison (Member 6)
+8. Live demo of the GUI: classification page (compare both), segmentation page with overlay and pixel distribution (Member 7)
+9. Limits, course vs additions, conclusion, questions (Member 8)
+Prepare the demo images beforehand (one EuroSAT tile and one LoveDA tile not used in training) and keep a screenshot as backup.

@@ -1,0 +1,10 @@
+# Install the CUDA build of torch and torchvision FIRST (see README), then this file.
+torch>=2.4
+torchvision>=0.19
+matplotlib>=3.7
+numpy>=1.24
+Pillow>=10.0
+# NOT used in the course (documented in docs/COURSE_MAPPING.md)
+pandas>=2.0            # GUI tables
+streamlit>=1.30        # GUI only
+pytest>=7.0            # tests only
